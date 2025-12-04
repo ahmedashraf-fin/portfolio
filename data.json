@@ -1,0 +1,144 @@
+{
+  "personalInfo": {
+    "name": "Ahmed Ashraf",
+    "title": "Accountant & Financial Professional",
+    "email": "ahmedashraft9891@gmail.com",
+    "phone": "+201124391342",
+    "location": "Bolak El Dakror, Giza",
+    "avatar": "./assets/images/AhmedAhsraf.png",
+    "social": [],
+    "linkTree": ""
+  },
+  "about": {
+    "description": "Detail-oriented Accountant with hands-on experience in financial operations, tax preparation, and compliance. Skilled in maintaining accurate financial records, processing invoices, and preparing monthly reports. Proficient in accounting software and Microsoft Excel for financial data tracking and analysis. Completed mandatory military service and graduated with a Bachelor of Commerce in Accounting from Cairo University.",
+    "mission": "💼 Professional Focus: I am committed to delivering accurate financial reporting and ensuring regulatory compliance. My goal is to support businesses in maintaining financial integrity while optimizing their accounting processes through efficient use of technology and best practices."
+  },
+  "services": [
+    {
+      "title": "Bookkeeping & Financial Records",
+      "description": "Maintaining accurate financial records, data entry, invoice processing, and organizing financial documentation with attention to detail.",
+      "iconName": "book-outline"
+    },
+    {
+      "title": "Tax Preparation & Compliance",
+      "description": "Preparing tax documents, ensuring compliance with Egyptian tax regulations, and gathering supporting documentation for client filings.",
+      "iconName": "documents-outline"
+    },
+    {
+      "title": "Financial Reporting",
+      "description": "Preparing monthly financial reports and statements, providing insights into business performance and financial health.",
+      "iconName": "stats-chart-outline"
+    },
+    {
+      "title": "Accounts Payable & Receivable",
+      "description": "Processing accounts payable and receivable transactions efficiently, ensuring timely payments and collections management.",
+      "iconName": "cash-outline"
+    },
+    {
+      "title": "Financial Analysis & Excel",
+      "description": "Using Microsoft Excel and accounting software for financial data tracking, analysis, and creating detailed financial reports.",
+      "iconName": "analytics-outline"
+    },
+    {
+      "title": "Accounting Software Management",
+      "description": "Proficient in various accounting software systems for efficient record-keeping, reporting, and financial operations management.",
+      "iconName": "desktop-outline"
+    }
+  ],
+  "testimonials": [],
+  "skills": {
+    "technologies": [
+      {
+        "name": "ICDL Certified",
+        "level": "Advanced"
+      },
+      {
+        "name": "Microsoft Excel",
+        "level": "Advanced"
+      },
+      {
+        "name": "Microsoft Word",
+        "level": "Advanced"
+      },
+      {
+        "name": "Microsoft PowerPoint",
+        "level": "Advanced"
+      },
+      {
+        "name": "Accounting Software",
+        "level": "Advanced"
+      },
+      {
+        "name": "Email & Office Tools",
+        "level": "Advanced"
+      },
+      {
+        "name": "Working Under Pressure",
+        "level": "Advanced"
+      },
+      {
+        "name": "Time Management",
+        "level": "Advanced"
+      },
+      {
+        "name": "Quick Learning",
+        "level": "Advanced"
+      },
+      {
+        "name": "Team Collaboration",
+        "level": "Advanced"
+      },
+      {
+        "name": "Reliability",
+        "level": "Advanced"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Good"
+      }
+    ],
+    "professionalSkills": [
+      {
+        "name": "Financial Reporting",
+        "percentage": 90
+      },
+      {
+        "name": "Tax Compliance",
+        "percentage": 85
+      },
+      {
+        "name": "Bookkeeping",
+        "percentage": 95
+      },
+      {
+        "name": "Excel & Data Analysis",
+        "percentage": 90
+      }
+    ]
+  },
+  "education": [
+    {
+      "school": "Cairo University Faculty of Commerce",
+      "years": "Graduated: Jan. 2024",
+      "description": "Bachelor of Commerce in Accounting"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Accountant",
+      "company": "ATC Accounting Office",
+      "years": "Jan. 2023 - Dec. 2023",
+      "description": "<ul><li>Daily accounting tasks including data entry, invoice processing, and financial record maintenance</li><li>Tax document preparation and Egyptian tax regulations compliance</li><li>Financial documentation filing systems management</li><li>Monthly financial reports and statements preparation support</li><li>Accounts payable and receivable transactions processing</li><li>Accounting software and Microsoft Excel usage for financial data tracking</li><li>Tax calculations and supporting documentation gathering</li></ul>"
+    }
+  ],
+  "certificates": [],
+  "volunteering": [],
+  "projects": [],
+  "blogs": []
+}
